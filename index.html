@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Class Reminder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1><i class="fa-solid fa-bell"></i> Smart Class Reminder</h1>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+
+        <div class="card">
+            <i class="fa-solid fa-calendar-day"></i>
+            <h3>Today's Classes</h3>
+            <p id="todayCount">0</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-clock"></i>
+            <h3>Upcoming Classes</h3>
+            <p id="upcomingCount">0</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-book"></i>
+            <h3>Next Class</h3>
+            <p id="nextClass">No Classes</p>
+        </div>
+
+    </section>
+
+    <!-- Add Class Form -->
+    <section class="form-container">
+
+        <h2>Add New Class</h2>
+
+        <form id="classForm">
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Subject Name"
+                required>
+
+            <input
+                type="text"
+                id="faculty"
+                placeholder="Faculty Name"
+                required>
+
+            <input
+                type="date"
+                id="date"
+                required>
+
+            <input
+                type="time"
+                id="time"
+                required>
+
+            <input
+                type="text"
+                id="room"
+                placeholder="Room Number"
+                required>
+
+            <button type="submit">
+                <i class="fa-solid fa-plus"></i>
+                Add Class
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Scheduled Classes -->
+   <section class="class-list">
+
+    <h2>Scheduled Classes</h2>
+
+    <div id="classesContainer"></div>
+
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
